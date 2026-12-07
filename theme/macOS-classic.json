@@ -63,6 +63,8 @@
     "panelInput.border": "#DCDBDA",
     "panelTitle.activeBorder": "#101010",
     "panelTitle.activeForeground": "#24292e",
+    "modernTab.activeForeground": "#24292e",
+    "modernTab.activeBackground": "#DEDEDE",
     "input.background": "#ffffff",
     "input.foreground": "#262426",
     "input.border": "#e0e0e0",
